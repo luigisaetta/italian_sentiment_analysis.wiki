@@ -1,0 +1,1 @@
+[feel-it](https://huggingface.co/MilaNLProc/feel-it-italian-sentiment)
