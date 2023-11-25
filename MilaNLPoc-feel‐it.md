@@ -1,3 +1,5 @@
+[feel-it-italian-sentiment)](https://huggingface.co/MilaNLProc/feel-it-italian-sentiment)
+
 Il modello classifica i testi soltanto in due classi (negativo, positivo)
 
 Sul mio dataset second_dataset.csv ha un'accuratezza bassa (0.69).
