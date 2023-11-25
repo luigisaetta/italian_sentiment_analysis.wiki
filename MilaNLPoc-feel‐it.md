@@ -1,4 +1,4 @@
-[feel-it-italian-sentiment)](https://huggingface.co/MilaNLProc/feel-it-italian-sentiment)
+[feel-it-italian-sentiment](https://huggingface.co/MilaNLProc/feel-it-italian-sentiment)
 
 Il modello classifica i testi soltanto in due classi (negativo, positivo)
 
