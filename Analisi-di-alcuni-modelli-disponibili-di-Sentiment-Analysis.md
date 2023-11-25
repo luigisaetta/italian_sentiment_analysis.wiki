@@ -1,1 +1,1 @@
-* [MilaNLPoc/feel-it](https://huggingface.co/MilaNLProc/feel-it-italian-sentiment)
+* [MilaNLPoc/feel-it](https://github.com/luigisaetta/italian_sentiment_analysis/wiki/MilaNLPoc-feel%E2%80%90it)
